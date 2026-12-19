@@ -4,44 +4,54 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 
-const youtubeChannelUrl = 'https://www.youtube.com/channel/UCkHsZTrmIJM808inmqqPqOw';
-
 const albums = [
 	{
 		title: 'Under a Leafless Tree',
 		releaseDate: '9 Feb 2026',
 		cover: 'https://cdn.amuse.io/c1d7d4e9-df02-455e-a750-5b719eef6b8e.400x400.jpg',
 		smartlink: 'https://share.amuse.io/album/koan-waves-under-a-leafless-tree-1',
+		youtubeLink:
+			'https://www.youtube.com/watch?v=dmDwQU0doYw&list=OLAK5uy_n3EwW6l2jriPYGj6DJlyv4Nw1bgfgy-Ds',
 	},
 	{
 		title: 'Age Is Shaping Their Inner Faces',
 		releaseDate: '6 Oct 2024',
 		cover: 'https://cdn.amuse.io/e100e86e-c99b-4269-9917-f8fadd35f4f8.400x400.jpg',
 		smartlink: 'https://share.amuse.io/album/koan-waves-age-is-shaping-their-inner-faces',
+		youtubeLink:
+			'https://www.youtube.com/watch?v=MDzYtqMl3mo&list=OLAK5uy_k5fbYKd3vAQ8feUvRwzGzi62CzqJhNOJc',
 	},
 	{
 		title: 'An AI Dreams of the Moon',
 		releaseDate: '18 Oct 2023',
 		cover: 'https://cdn.amuse.io/a4f5499e-ce98-4a44-a90f-32798bc04866.400x400.jpg',
 		smartlink: 'https://share.amuse.io/album/koan-waves-an-ai-dreams-of-the-moon',
+		youtubeLink:
+			'https://www.youtube.com/watch?v=RBJZNq6e7nE&list=OLAK5uy_lLgKt8qEzcDiUzBx8EtSuY3DxglwckY9U',
 	},
 	{
 		title: 'The 3rd Attempt to Bridge the Gap',
 		releaseDate: '16 Feb 2023',
 		cover: 'https://cdn.amuse.io/a10b094b-0e44-4a05-9a09-364797ce0aeb.400x400.jpg',
 		smartlink: 'https://share.amuse.io/album/koan-waves-the-3rd-attempt-to-bridge-the-gap',
+		youtubeLink:
+			'https://www.youtube.com/watch?v=ukkbOUgR5Rg&list=OLAK5uy_mbashXOu5yu8XfecZeoqBe_42vx8kSj-w',
 	},
 	{
 		title: 'Facing the Evil´s Impact',
 		releaseDate: '3 Aug 2022',
 		cover: 'https://cdn.amuse.io/5facad5e-f627-4fe3-bd9d-e8d25ff41016.400x400.jpg',
 		smartlink: 'https://share.amuse.io/album/koan-waves-facing-the-evil-s-impact',
+		youtubeLink:
+			'https://www.youtube.com/watch?v=jOHq8WORkYE&list=OLAK5uy_lh01kVSRIxTgCv8opsjJeqFNBzHcEM4G4',
 	},
 	{
 		title: 'Behind your Shadow',
 		releaseDate: '14 May 2022',
 		cover: 'https://cdn.amuse.io/b259bc65-6eef-41e6-a2eb-b32e797354f4.400x400.jpg',
 		smartlink: 'https://share.amuse.io/album/koan-waves-behind-your-shadow',
+		youtubeLink:
+			'https://www.youtube.com/watch?v=cqIUTOVoMaw&list=OLAK5uy_n7I53QufFzZMPpXmHiSYxsaiOyiWFcZNU',
 	},
 ];
 ---
@@ -75,7 +85,7 @@ const albums = [
 								<a href={album.smartlink} target="_blank" rel="noopener noreferrer">
 									Play album
 								</a>
-								<a href={youtubeChannelUrl} target="_blank" rel="noopener noreferrer">
+								<a href={album.youtubeLink} target="_blank" rel="noopener noreferrer">
 									Play on YouTube
 								</a>
 							</div>
