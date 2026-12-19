@@ -4,6 +4,8 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 
+const youtubeChannelUrl = 'https://www.youtube.com/channel/UCkHsZTrmIJM808inmqqPqOw';
+
 const albums = [
 	{
 		title: 'Under a Leafless Tree',
@@ -69,9 +71,14 @@ const albums = [
 						<div class="album-info">
 							<h2>{album.title}</h2>
 							<p class="release-date">Released {album.releaseDate}</p>
-							<a href={album.smartlink} target="_blank" rel="noopener noreferrer">
-								Play album
-							</a>
+							<div class="album-links">
+								<a href={album.smartlink} target="_blank" rel="noopener noreferrer">
+									Play album
+								</a>
+								<a href={youtubeChannelUrl} target="_blank" rel="noopener noreferrer">
+									Play on YouTube
+								</a>
+							</div>
 						</div>
 					</li>
 				))}
@@ -135,9 +142,15 @@ const albums = [
 		font-size: 0.9rem;
 	}
 
-	.album-card a {
-		display: inline-block;
+	.album-links {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0.35rem;
 		margin-top: 0.75rem;
+	}
+
+	.album-links a {
 		font-size: 1rem;
 		font-weight: 700;
 	}
