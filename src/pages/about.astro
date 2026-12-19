@@ -30,12 +30,21 @@ import Header from '../components/Header.astro';
 						Koans are a part of Zen practice, one of the interests that inspires me.
 					</p>
 					<a
-						class="instagram-link"
+						class="social-profile-link"
 						href="https://www.instagram.com/koanwaves/"
 						target="_blank"
 						rel="noopener noreferrer"
 					>
 						Follow @koanwaves on Instagram
+						<span aria-hidden="true">&nearr;</span>
+					</a>
+					<a
+						class="social-profile-link"
+						href="https://bsky.app/profile/koanwaves.bsky.social"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Visit me on Bluesky
 						<span aria-hidden="true">&nearr;</span>
 					</a>
 				</div>
@@ -107,7 +116,7 @@ import Header from '../components/Header.astro';
 		color: var(--theme-muted);
 	}
 
-	.instagram-link {
+	.social-profile-link {
 		display: inline-flex;
 		align-items: center;
 		gap: 0.65rem;
@@ -120,13 +129,13 @@ import Header from '../components/Header.astro';
 		font-weight: 600;
 	}
 
-	.instagram-link:hover {
+	.social-profile-link:hover {
 		border-color: var(--primary-hover);
 		background: var(--theme-surface-raised);
 		color: var(--theme-text);
 	}
 
-	.instagram-link span {
+	.social-profile-link span {
 		color: #a8a6ff;
 	}
 
