@@ -1,0 +1,212 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+import { SITE_TITLE } from '../../consts';
+
+const links = [
+	{
+		title: 'Silvia Dobesberger',
+		url: 'https://www.silvia-dobesberger.at',
+		category: 'Sleep coaching',
+		description:
+			'Sleep coaching and psychosocial counseling for women seeking more calm, balance, and better sleep.',
+		image:
+			'https://www.silvia-dobesberger.at/wp-content/uploads/go-x/u/09ceb455-4d05-495b-b956-2694bd460fea/l0,t222,w1328,h1524/image-768x881.jpg',
+		imageAlt: "Image from Silvia Dobesberger's website introducing her sleep coaching work",
+		imageFit: 'cover',
+	},
+	{
+		title: 'Michis Art',
+		url: 'https://www.michis.art',
+		category: 'Photography and creative projects',
+		description:
+			'A personal collection of photography, travel, and creative work by Michi Sauer, who lives and works in Vienna.',
+		image:
+			'https://files.websitebuilder.easyname.com/ff/59/ff593fbd-a986-416e-b5e6-ae01e21fe19a.jpeg',
+		imageAlt: 'Coastal landscape at Playa de Oyambre, featured on Michis Art',
+		imageFit: 'cover',
+	},
+	{
+		title: 'Tierschutzforum',
+		url: 'https://www.tierschutzforum.at',
+		category: 'Animal welfare',
+		description:
+			'An Austrian animal-welfare forum sharing campaigns, events, and resources for better protection of animals.',
+		image:
+			'https://www.tierschutzforum.at/wp-content/uploads/2020/03/Das-gute-Leben-für-wirklich-alle-e1587403204952.png',
+		imageAlt: 'Tierschutzforum banner about a good life for everyone',
+		imageFit: 'contain',
+	},
+];
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title={`${SITE_TITLE} | Links`}
+			description="A few people, creative projects, and causes worth exploring."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main class="links-page">
+			<p class="eyebrow">[ Koan Waves / places to explore ]</p>
+			<h1 class="display-title">Links</h1>
+			<p class="links-intro">People, creative projects, and causes worth exploring.</p>
+			<section class="link-grid" aria-label="Featured websites">
+				{
+					links.map((link) => (
+						<article class="link-card">
+							<a
+								class="link-thumbnail"
+								href={link.url}
+								target="_blank"
+								rel="noopener noreferrer"
+								aria-label={`Visit ${link.title}`}
+								style={link.imageFit === 'contain' ? 'background-color: #a3c62a' : undefined}
+							>
+								<img
+									src={link.image}
+									alt={link.imageAlt}
+									loading="lazy"
+									decoding="async"
+									style={`object-fit: ${link.imageFit}`}
+								/>
+							</a>
+							<div class="link-card-content">
+								<p class="eyebrow">{link.category}</p>
+								<h2>{link.title}</h2>
+								<p class="link-description">{link.description}</p>
+								<a class="site-link" href={link.url} target="_blank" rel="noopener noreferrer">
+									Visit website <span aria-hidden="true">&nearr;</span>
+								</a>
+							</div>
+						</article>
+					))
+				}
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.links-page {
+		width: 1100px;
+		padding-top: 4rem;
+	}
+
+	.links-page > .eyebrow {
+		margin-bottom: 1.4rem;
+	}
+
+	.links-intro {
+		margin: 1.5rem 0 3rem;
+		color: var(--theme-muted);
+		font-size: 1.1rem;
+	}
+
+	.link-grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1.25rem;
+	}
+
+	.link-card {
+		display: flex;
+		min-width: 0;
+		flex-direction: column;
+		overflow: hidden;
+		border: 1px solid var(--theme-border);
+		border-radius: 12px;
+		background:
+			linear-gradient(145deg, rgba(17, 15, 223, 0.1), rgba(255, 255, 255, 0.025)),
+			var(--theme-surface);
+		box-shadow: 0 14px 36px rgba(0, 0, 0, 0.2);
+	}
+
+	.link-thumbnail {
+		display: block;
+		aspect-ratio: 16 / 10;
+		overflow: hidden;
+		background: var(--theme-surface-raised);
+	}
+
+	.link-thumbnail img {
+		width: 100%;
+		height: 100%;
+		border-radius: 0;
+		object-fit: cover;
+		transition: transform 200ms ease;
+	}
+
+	.link-thumbnail:hover img {
+		transform: scale(1.03);
+	}
+
+	.link-card-content {
+		display: flex;
+		flex: 1;
+		flex-direction: column;
+		align-items: flex-start;
+		padding: 1.25rem;
+	}
+
+	.link-card-content > .eyebrow {
+		margin-bottom: 0.65rem;
+		color: #a8a6ff;
+		font-size: 0.68rem;
+	}
+
+	.link-card h2 {
+		margin-bottom: 0.65rem;
+		font-size: 1.4rem;
+	}
+
+	.link-description {
+		margin-bottom: 1.5rem;
+		color: var(--theme-muted);
+		font-size: 0.95rem;
+		line-height: 1.6;
+	}
+
+	.site-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		margin-top: auto;
+		padding: 0.65rem 0.9rem;
+		border: 1px solid var(--primary-hover);
+		border-radius: 999px;
+		background: var(--primary);
+		color: white;
+		font-family: 'Geist Mono', monospace;
+		font-size: 0.7rem;
+		font-weight: 600;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+	}
+
+	.site-link:hover {
+		background: var(--primary-hover);
+		color: white;
+	}
+
+	.site-link span {
+		color: #c9c8ff;
+	}
+
+	@media (max-width: 900px) {
+		.link-grid {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+
+	@media (max-width: 600px) {
+		.link-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
