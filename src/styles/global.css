@@ -380,6 +380,21 @@ td {
 	padding-top: 4rem;
 }
 
+.pics-page {
+	width: 1100px;
+	padding-top: 4rem;
+}
+
+.pics-page > .eyebrow {
+	margin-bottom: 1.4rem;
+}
+
+.pics-intro {
+	margin: 1.5rem 0 3rem;
+	color: var(--theme-muted);
+	font-size: 1.1rem;
+}
+
 .apps-page > .eyebrow,
 .links-page > .eyebrow {
 	margin-bottom: 1.4rem;
@@ -529,6 +544,17 @@ td {
 .app-thumbnail {
 	width: 100%;
 	border-radius: 8px;
+}
+
+.photo-thumbnail-link {
+	display: block;
+}
+
+.photo-thumbnail {
+	width: 100%;
+	aspect-ratio: 3 / 2;
+	border-radius: 8px;
+	object-fit: cover;
 }
 
 .app-info h2 {

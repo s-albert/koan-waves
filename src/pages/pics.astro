@@ -1,0 +1,61 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
+
+const profileUrl = 'https://www.fotocommunity.de/fotograf/albert-strimitzer/441688';
+const photosUrl = 'https://www.fotocommunity.de/user_photos/441688';
+const featuredPhoto =
+	'https://img.fotocommunity.com/kirche-in-baerenbach-ebb76bfa-f8e1-4501-820f-340f45029750.jpg?height=400';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title={`${SITE_TITLE} | Pics`}
+			description="Photography by Albert Strimitzer on Fotocommunity."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main class="pics-page">
+			<p class="eyebrow">[ Koan Waves / photography ]</p>
+			<h1 class="display-title">Pics</h1>
+			<p class="pics-intro">Photography and a little about my work.</p>
+			<article class="app-card photo-profile-card">
+				<a
+					class="photo-thumbnail-link"
+					href={profileUrl}
+					target="_blank"
+					rel="noopener noreferrer"
+					aria-label="View Albert Strimitzer's Fotocommunity profile"
+				>
+					<img
+						class="photo-thumbnail"
+						src={featuredPhoto}
+						alt="Church in Bärenbach, a featured photo by Albert Strimitzer"
+						width="600"
+						height="400"
+						loading="lazy"
+						decoding="async"
+					/>
+				</a>
+				<div class="app-info">
+					<p class="eyebrow">FOTOCOMMUNITY</p>
+					<h2>Albert Strimitzer</h2>
+					<p>
+						Through my photos, I try to express a certain inner mood—or, in other words, a longing
+						for simplicity and diversity, for clarity and infinity. These are obviously
+						contradictions, but that is how it is. That is the appeal.
+					</p>
+					<a class="site-link" href={photosUrl} target="_blank" rel="noopener noreferrer">
+						View all photos
+					</a>
+				</div>
+			</article>
+		</main>
+		<Footer />
+	</body>
+</html>
