@@ -12,35 +12,3 @@ const isActive = href === pathname || href === '/' + (subpath?.[0] || '');
 <a href={href} class:list={[className, { active: isActive }]} {...props}>
 	<slot />
 </a>
-
-<style>
-	a {
-		position: relative;
-		display: inline-block;
-		padding: 0.65rem 0.8rem;
-		color: var(--theme-muted);
-		font-size: 0.9rem;
-		text-decoration: none;
-	}
-
-	a:hover,
-	a.active {
-		color: var(--theme-text);
-	}
-
-	a.active::after {
-		position: absolute;
-		right: 0.8rem;
-		bottom: 0.3rem;
-		left: 0.8rem;
-		height: 2px;
-		background: var(--primary);
-		content: '';
-	}
-
-	@media (max-width: 640px) {
-		a {
-			padding: 0.4rem 0.65rem;
-		}
-	}
-</style>

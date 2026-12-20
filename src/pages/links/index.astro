@@ -60,19 +60,24 @@ const links = [
 					links.map((link) => (
 						<article class="link-card">
 							<a
-								class="link-thumbnail"
+								class:list={[
+									'link-thumbnail',
+									{ 'link-thumbnail-contained': link.imageFit === 'contain' },
+								]}
 								href={link.url}
 								target="_blank"
 								rel="noopener noreferrer"
 								aria-label={`Visit ${link.title}`}
-								style={link.imageFit === 'contain' ? 'background-color: #a3c62a' : undefined}
 							>
 								<img
+									class:list={[
+										'link-thumbnail-image',
+										{ 'link-thumbnail-image-contain': link.imageFit === 'contain' },
+									]}
 									src={link.image}
 									alt={link.imageAlt}
 									loading="lazy"
 									decoding="async"
-									style={`object-fit: ${link.imageFit}`}
 								/>
 							</a>
 							<div class="link-card-content">
@@ -91,122 +96,3 @@ const links = [
 		<Footer />
 	</body>
 </html>
-
-<style>
-	.links-page {
-		width: 1100px;
-		padding-top: 4rem;
-	}
-
-	.links-page > .eyebrow {
-		margin-bottom: 1.4rem;
-	}
-
-	.links-intro {
-		margin: 1.5rem 0 3rem;
-		color: var(--theme-muted);
-		font-size: 1.1rem;
-	}
-
-	.link-grid {
-		display: grid;
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-		gap: 1.25rem;
-	}
-
-	.link-card {
-		display: flex;
-		min-width: 0;
-		flex-direction: column;
-		overflow: hidden;
-		border: 1px solid var(--theme-border);
-		border-radius: 12px;
-		background:
-			linear-gradient(145deg, rgba(17, 15, 223, 0.1), rgba(255, 255, 255, 0.025)),
-			var(--theme-surface);
-		box-shadow: 0 14px 36px rgba(0, 0, 0, 0.2);
-	}
-
-	.link-thumbnail {
-		display: block;
-		aspect-ratio: 16 / 10;
-		overflow: hidden;
-		background: var(--theme-surface-raised);
-	}
-
-	.link-thumbnail img {
-		width: 100%;
-		height: 100%;
-		border-radius: 0;
-		object-fit: cover;
-		transition: transform 200ms ease;
-	}
-
-	.link-thumbnail:hover img {
-		transform: scale(1.03);
-	}
-
-	.link-card-content {
-		display: flex;
-		flex: 1;
-		flex-direction: column;
-		align-items: flex-start;
-		padding: 1.25rem;
-	}
-
-	.link-card-content > .eyebrow {
-		margin-bottom: 0.65rem;
-		color: #a8a6ff;
-		font-size: 0.68rem;
-	}
-
-	.link-card h2 {
-		margin-bottom: 0.65rem;
-		font-size: 1.4rem;
-	}
-
-	.link-description {
-		margin-bottom: 1.5rem;
-		color: var(--theme-muted);
-		font-size: 0.95rem;
-		line-height: 1.6;
-	}
-
-	.site-link {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.5rem;
-		margin-top: auto;
-		padding: 0.65rem 0.9rem;
-		border: 1px solid var(--primary-hover);
-		border-radius: 999px;
-		background: var(--primary);
-		color: white;
-		font-family: 'Geist Mono', monospace;
-		font-size: 0.7rem;
-		font-weight: 600;
-		letter-spacing: 0.04em;
-		text-transform: uppercase;
-	}
-
-	.site-link:hover {
-		background: var(--primary-hover);
-		color: white;
-	}
-
-	.site-link span {
-		color: #c9c8ff;
-	}
-
-	@media (max-width: 900px) {
-		.link-grid {
-			grid-template-columns: repeat(2, minmax(0, 1fr));
-		}
-	}
-
-	@media (max-width: 600px) {
-		.link-grid {
-			grid-template-columns: 1fr;
-		}
-	}
-</style>
