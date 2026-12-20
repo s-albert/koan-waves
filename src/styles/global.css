@@ -289,10 +289,10 @@ td {
 .album-links a,
 .app-info > a,
 .site-link {
-	border: 1px solid var(--primary-hover);
+	border: 1px solid #444;
 	border-radius: 999px;
-	background: var(--primary);
-	color: white;
+	background: #000;
+	color: #aaa;
 	font-family: 'Geist Mono', monospace;
 	text-transform: uppercase;
 }
@@ -309,8 +309,9 @@ td {
 .album-links a:hover,
 .app-info > a:hover,
 .site-link:hover {
-	background: var(--primary-hover);
-	color: white;
+	border-color: #666;
+	background: #111;
+	color: #ddd;
 }
 
 .site-footer {

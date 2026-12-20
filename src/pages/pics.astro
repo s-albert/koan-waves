@@ -7,7 +7,7 @@ import { SITE_TITLE } from '../consts';
 const profileUrl = 'https://www.fotocommunity.de/fotograf/albert-strimitzer/441688';
 const photosUrl = 'https://www.fotocommunity.de/user_photos/441688';
 const featuredPhoto =
-	'https://img.fotocommunity.com/kirche-in-baerenbach-ebb76bfa-f8e1-4501-820f-340f45029750.jpg?height=400';
+	'https://img.fotocommunity.com/sonnenuntergang-2100-9b5f8f63-4564-47a7-8c0e-0c644cba3ace.jpg?width=600';
 ---
 
 <!doctype html>
@@ -15,7 +15,7 @@ const featuredPhoto =
 	<head>
 		<BaseHead
 			title={`${SITE_TITLE} | Pics`}
-			description="Photography by Albert Strimitzer on Fotocommunity."
+			description="Photography by Albert S. on Fotocommunity."
 		/>
 	</head>
 	<body>
@@ -30,12 +30,12 @@ const featuredPhoto =
 					href={profileUrl}
 					target="_blank"
 					rel="noopener noreferrer"
-					aria-label="View Albert Strimitzer's Fotocommunity profile"
+					aria-label="View Albert's Fotocommunity profile"
 				>
 					<img
 						class="photo-thumbnail"
 						src={featuredPhoto}
-						alt="Church in Bärenbach, a featured photo by Albert Strimitzer"
+						alt="Sunset 2100, a photo by Albert Strimitzer"
 						width="600"
 						height="400"
 						loading="lazy"
@@ -44,7 +44,7 @@ const featuredPhoto =
 				</a>
 				<div class="app-info">
 					<p class="eyebrow">FOTOCOMMUNITY</p>
-					<h2>Albert Strimitzer</h2>
+					<h2>Albert S.</h2>
 					<p>
 						Through my photos, I try to express a certain inner mood—or, in other words, a longing
 						for simplicity and diversity, for clarity and infinity. These are obviously
