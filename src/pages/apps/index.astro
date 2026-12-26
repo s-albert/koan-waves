@@ -12,6 +12,10 @@ const meditationGardenUrl = 'https://meditationgarden.koanwaves.cc/';
 const meditationGardenDescription =
 	'Meditation Garden supports your meditation practice with a configurable timer, a practice log, chants, and an interactive Zen garden. Personalize sessions with preparation time, interval signals, singing bowls, woodblock, vibration, and optional background audio. The timer continues while the screen is locked, with notification controls to pause or stop. Record and review your practice in the logbook. Edit chants and import or export them as text. In the Zen garden, rake the sand, place stones, and add grass. AI can generate a 3D image, which requires your own Gemini or OpenAI API key (settings).';
 const meditationGardenThumbnail = '/meditation-garden-cover.png';
+const messageReuseUrl = 'https://messagereuse.koanwaves.cc';
+const messageReuseDescription =
+	'Native Android app for storing, editing, and reordering reusable message templates. Share templates with Android apps, automatically expand date, time, and location placeholders, and optionally improve drafts with on-device AI.';
+const messageReuseThumbnail = '/message-reuse-icon.png';
 ---
 
 <!doctype html>
@@ -29,6 +33,40 @@ const meditationGardenThumbnail = '/meditation-garden-cover.png';
 			<p class="eyebrow">[ Koan Waves / tools ]</p>
 			<h1 class="display-title">Apps</h1>
 			<p class="apps-intro">Creative tools and useful utilities.</p>
+			<article class="app-card">
+				<a
+					class="app-thumbnail-link"
+					href={messageReuseUrl}
+					target="_blank"
+					rel="noopener noreferrer"
+					aria-label="Visit the Message Re-use app website"
+				>
+					<img
+						class="app-thumbnail"
+						src={messageReuseThumbnail}
+						alt="Message Re-use app icon"
+					/>
+				</a>
+				<div class="app-info">
+					<h2>Message Re-use</h2>
+					<div class="platform-badges" aria-label="Available platforms">
+						<span class="platform-badge">
+							<svg viewBox="0 0 24 24" aria-hidden="true">
+								<path d="M7 2h10a2 2 0 012 2v16a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2zm1 3v14h8V5H8zm4 15.1a1.1 1.1 0 100-2.2 1.1 1.1 0 000 2.2z" fill="currentColor" />
+							</svg>
+							<span>Android</span>
+						</span>
+					</div>
+					<p>{messageReuseDescription}</p>
+					<a
+						href={messageReuseUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Visit Message Re-use
+					</a>
+				</div>
+			</article>
 			<article class="app-card">
 				<a
 					class="app-thumbnail-link"
@@ -57,7 +95,7 @@ const meditationGardenThumbnail = '/meditation-garden-cover.png';
 					</div>
 					<p>{appDescription}</p>
 					<a href={appUrl} target="_blank" rel="noopener noreferrer">
-						Visit Shakuhachi
+						Visit Shakuhachi Webpage
 					</a>
 				</div>
 			</article>
@@ -104,7 +142,7 @@ const meditationGardenThumbnail = '/meditation-garden-cover.png';
 						target="_blank"
 						rel="noopener noreferrer"
 					>
-						Visit Meditation Garden
+						Run Meditation Garden
 					</a>
 				</div>
 			</article>
