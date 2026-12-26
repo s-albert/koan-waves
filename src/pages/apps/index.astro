@@ -15,7 +15,7 @@ const meditationGardenThumbnail = '/meditation-garden-cover.png';
 const messageReuseUrl = 'https://messagereuse.koanwaves.cc';
 const messageReuseDescription =
 	'Native Android app for storing, editing, and reordering reusable message templates. Share templates with Android apps, automatically expand date, time, and location placeholders, and optionally improve drafts with on-device AI.';
-const messageReuseThumbnail = '/message-reuse-icon.png';
+const messageReuseThumbnail = '/message-reuse-cover.jpeg';
 ---
 
 <!doctype html>
@@ -33,40 +33,6 @@ const messageReuseThumbnail = '/message-reuse-icon.png';
 			<p class="eyebrow">[ Koan Waves / tools ]</p>
 			<h1 class="display-title">Apps</h1>
 			<p class="apps-intro">Creative tools and useful utilities.</p>
-			<article class="app-card">
-				<a
-					class="app-thumbnail-link"
-					href={messageReuseUrl}
-					target="_blank"
-					rel="noopener noreferrer"
-					aria-label="Visit the Message Re-use app website"
-				>
-					<img
-						class="app-thumbnail"
-						src={messageReuseThumbnail}
-						alt="Message Re-use app icon"
-					/>
-				</a>
-				<div class="app-info">
-					<h2>Message Re-use</h2>
-					<div class="platform-badges" aria-label="Available platforms">
-						<span class="platform-badge">
-							<svg viewBox="0 0 24 24" aria-hidden="true">
-								<path d="M7 2h10a2 2 0 012 2v16a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2zm1 3v14h8V5H8zm4 15.1a1.1 1.1 0 100-2.2 1.1 1.1 0 000 2.2z" fill="currentColor" />
-							</svg>
-							<span>Android</span>
-						</span>
-					</div>
-					<p>{messageReuseDescription}</p>
-					<a
-						href={messageReuseUrl}
-						target="_blank"
-						rel="noopener noreferrer"
-					>
-						Visit Message Re-use
-					</a>
-				</div>
-			</article>
 			<article class="app-card">
 				<a
 					class="app-thumbnail-link"
@@ -143,6 +109,40 @@ const messageReuseThumbnail = '/message-reuse-icon.png';
 						rel="noopener noreferrer"
 					>
 						Run Meditation Garden
+					</a>
+				</div>
+			</article>
+			<article class="app-card">
+				<a
+					class="app-thumbnail-link"
+					href={messageReuseUrl}
+					target="_blank"
+					rel="noopener noreferrer"
+					aria-label="Visit the Message Re-use app website"
+				>
+					<img
+						class="app-thumbnail"
+						src={messageReuseThumbnail}
+						alt="Messages and templates being reused"
+					/>
+				</a>
+				<div class="app-info">
+					<h2>Message Re-use</h2>
+					<div class="platform-badges" aria-label="Available platforms">
+						<span class="platform-badge">
+							<svg viewBox="0 0 24 24" aria-hidden="true">
+								<path d="M7 2h10a2 2 0 012 2v16a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2zm1 3v14h8V5H8zm4 15.1a1.1 1.1 0 100-2.2 1.1 1.1 0 000 2.2z" fill="currentColor" />
+							</svg>
+							<span>Android</span>
+						</span>
+					</div>
+					<p>{messageReuseDescription}</p>
+					<a
+						href={messageReuseUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Visit Message Re-use
 					</a>
 				</div>
 			</article>
