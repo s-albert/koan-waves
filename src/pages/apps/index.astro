@@ -8,6 +8,10 @@ const appUrl = 'https://shakuhachi.azurewebsites.net/';
 const appDescription =
 	'Shakuhachi Windows Application: Create, edit, and play shakuhachi music using traditional Kinko and Tozan notation. The app includes notation conversion, multi-track MIDI playback, and MIDI import and export.';
 const appThumbnail = 'https://shakuhachi.azurewebsites.net/img/kinko.png';
+const meditationGardenUrl = 'https://meditationgarden.koanwaves.cc/';
+const meditationGardenDescription =
+	'A peaceful Zen and mindfulness app for finding calm, focus, and inner peace.';
+const meditationGardenThumbnail = '/meditation-garden-cover.png';
 ---
 
 <!doctype html>
@@ -46,6 +50,32 @@ const appThumbnail = 'https://shakuhachi.azurewebsites.net/img/kinko.png';
 					<p>{appDescription}</p>
 					<a href={appUrl} target="_blank" rel="noopener noreferrer">
 						Visit Shakuhachi
+					</a>
+				</div>
+			</article>
+			<article class="app-card">
+				<a
+					class="app-thumbnail-link"
+					href={meditationGardenUrl}
+					target="_blank"
+					rel="noopener noreferrer"
+					aria-label="Visit the Meditation Garden app website"
+				>
+					<img
+						class="app-thumbnail"
+						src={meditationGardenThumbnail}
+						alt="Meditation Garden with rocks and raked sand"
+					/>
+				</a>
+				<div class="app-info">
+					<h2>Meditation Garden</h2>
+					<p>{meditationGardenDescription}</p>
+					<a
+						href={meditationGardenUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Visit Meditation Garden
 					</a>
 				</div>
 			</article>

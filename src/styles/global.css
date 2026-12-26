@@ -538,6 +538,10 @@ td {
 	padding: 1.5rem;
 }
 
+.app-card + .app-card {
+	margin-top: 1.5rem;
+}
+
 .app-thumbnail-link {
 	display: block;
 }
