@@ -12,9 +12,13 @@ const meditationGardenUrl = 'https://meditationgarden.koanwaves.cc/';
 const meditationGardenDescription =
 	'Meditation Garden supports your meditation practice with a configurable timer, a practice log, chants, and an interactive Zen garden. Personalize sessions with preparation time, interval signals, singing bowls, woodblock, vibration, and optional background audio. The timer continues while the screen is locked, with notification controls to pause or stop. Record and review your practice in the logbook. Edit chants and import or export them as text. In the Zen garden, rake the sand, place stones, and add grass. AI can generate a 3D image, which requires your own Gemini or OpenAI API key (settings).';
 const meditationGardenThumbnail = '/meditation-garden-cover.png';
+const countingMetronomeUrl = 'https://s-albert.github.io/Counting-Metronom/';
+const countingMetronomeDescription =
+	'A progressive web app that helps musicians practise complex rhythms that require steady, active counting.';
+const countingMetronomeThumbnail = '/counting-metronome-cover.jpeg';
 const messageReuseUrl = 'https://messagereuse.koanwaves.cc';
 const messageReuseDescription =
-	'Native Android app for storing, editing, and reordering reusable message templates. Share templates with Android apps, automatically expand date, time, and location placeholders, and optionally improve drafts with on-device AI.';
+	'PWA (progressive web app) for storing, editing, and reordering reusable message templates. Share templates with Android apps, automatically expand date, time, and location placeholders, and optionally improve drafts with on-device AI.';
 const messageReuseThumbnail = '/message-reuse-cover.jpeg';
 ---
 
@@ -109,6 +113,41 @@ const messageReuseThumbnail = '/message-reuse-cover.jpeg';
 						rel="noopener noreferrer"
 					>
 						Run Meditation Garden
+					</a>
+				</div>
+			</article>
+			<article class="app-card">
+				<a
+					class="app-thumbnail-link"
+					href={countingMetronomeUrl}
+					target="_blank"
+					rel="noopener noreferrer"
+					aria-label="Visit the Counting Metronome app website"
+				>
+					<img
+						class="app-thumbnail"
+						src={countingMetronomeThumbnail}
+						alt="Metronome with complex rhythm and count illustrations"
+					/>
+				</a>
+				<div class="app-info">
+					<h2>Counting Metronome</h2>
+					<div class="platform-badges" aria-label="Available platforms">
+						<span class="platform-badge">
+							<svg viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" />
+								<path d="M3 12h18M12 3c2.2 2.5 3.3 5.5 3.3 9S14.2 18.5 12 21c-2.2-2.5-3.3-5.5-3.3-9S9.8 5.5 12 3z" fill="none" stroke="currentColor" stroke-width="1.5" />
+							</svg>
+							<span>Web</span>
+						</span>
+					</div>
+					<p>{countingMetronomeDescription}</p>
+					<a
+						href={countingMetronomeUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Run Counting Metronome
 					</a>
 				</div>
 			</article>
