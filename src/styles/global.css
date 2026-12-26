@@ -289,7 +289,7 @@ td {
 .album-links a,
 .app-info > a,
 .site-link {
-	border: 1px solid #444;
+	border: 0;
 	border-radius: 999px;
 	background: #000;
 	color: #aaa;
@@ -309,7 +309,6 @@ td {
 .album-links a:hover,
 .app-info > a:hover,
 .site-link:hover {
-	border-color: #666;
 	background: #111;
 	color: #ddd;
 }
@@ -746,7 +745,7 @@ td {
 	gap: 0.65rem;
 	margin-top: 0.75rem;
 	padding: 0.8rem 1.1rem;
-	border: 1px solid var(--theme-border);
+	border: 0;
 	border-radius: 999px;
 	background: var(--theme-surface);
 	font-size: 0.9rem;
@@ -754,7 +753,6 @@ td {
 }
 
 .social-profile-link:hover {
-	border-color: var(--primary-hover);
 	background: var(--theme-surface-raised);
 	color: var(--theme-text);
 }
