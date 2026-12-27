@@ -8,6 +8,8 @@ const profileUrl = 'https://www.fotocommunity.de/fotograf/albert-strimitzer/4416
 const photosUrl = 'https://www.fotocommunity.de/user_photos/441688';
 const pexelsUrl = 'https://www.pexels.com/de-DE/@koan-waves-477350572/';
 const virtualArtGalleryUrl = 'https://visit.virtualartgallery.com/koan';
+const youtubeUrl = 'https://www.youtube.com/watch?v=OY0vM8De-M8';
+const youtubeThumbnail = '/koan-youtube-thumbnail.jpg';
 const featuredPhoto =
 	'https://img.fotocommunity.com/sonnenuntergang-2100-9b5f8f63-4564-47a7-8c0e-0c644cba3ace.jpg?width=600';
 const pexelsPhoto =
@@ -27,7 +29,7 @@ const pexelsPhoto =
 		<main class="pics-page">
 			<p class="eyebrow">[ Koan Waves / Pictures ]</p>
 			<h1 class="display-title">Pictures</h1>
-			<p class="pics-intro">Photos and Paintings</p>
+			<p class="pics-intro">Photos, Videos and Paintings</p>
 			<article class="app-card photo-profile-card">
 				<a
 					class="photo-thumbnail-link"
@@ -112,6 +114,37 @@ const pexelsPhoto =
 					<p>Explore my photos and videos on Pexels.</p>
 					<a class="site-link" href={pexelsUrl} target="_blank" rel="noopener noreferrer">
 						View Pexels profile
+					</a>
+				</div>
+			</article>
+			<article class="app-card photo-profile-card">
+				<a
+					class="photo-thumbnail-link"
+					href={youtubeUrl}
+					target="_blank"
+					rel="noopener noreferrer"
+					aria-label="Watch the Koan Waves YouTube video"
+				>
+					<img
+						class="photo-thumbnail"
+						src={youtubeThumbnail}
+						alt="YouTube video thumbnail"
+						width="600"
+						height="400"
+						loading="lazy"
+						decoding="async"
+					/>
+				</a>
+				<div class="app-info">
+					<p class="eyebrow">YOUTUBE</p>
+					<p>Watch my music videos on YouTube.</p>
+					<a
+						class="site-link"
+						href={youtubeUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Watch video
 					</a>
 				</div>
 			</article>
