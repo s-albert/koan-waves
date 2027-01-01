@@ -1,0 +1,52 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
+
+const poetenUrl = 'https://www.poeten.de/search/14143946/';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title={`${SITE_TITLE} | Text`}
+			description="Texts by Koan Waves on Poeten.de."
+			image="/zero-cover.webp"
+		/>
+	</head>
+	<body>
+		<Header />
+		<main class="apps-page">
+			<p class="eyebrow">[ Koan Waves / Text ]</p>
+			<h1 class="display-title">Text</h1>
+			<article class="app-card">
+				<a
+					class="app-thumbnail-link"
+					href={poetenUrl}
+					target="_blank"
+					rel="noopener noreferrer"
+					aria-label="German poems and short stories"
+				>
+					<img
+						class="app-thumbnail"
+						src="/zero-cover.webp"
+						alt="Und doch nicht da... cover artwork by Koan Waves"
+						width="900"
+						height="900"
+						decoding="async"
+					/>
+				</a>
+				<div class="app-info">
+					<h2>Poeten.de</h2>
+					<p>Read my texts on Poeten.de.</p>
+					<a href={poetenUrl} target="_blank" rel="noopener noreferrer">
+						Visit Poeten.de
+					</a>
+				</div>
+			</article>
+		</main>
+		<Footer />
+	</body>
+</html>
