@@ -2,4 +2,4 @@
 // You can import this data from anywhere in your site by using the `import` keyword.
 
 export const SITE_TITLE = "Koan Waves";
-export const SITE_DESCRIPTION = "Creative works by Koan Waves.";
+export const SITE_DESCRIPTION = "Creative Works by Koan Waves.";
