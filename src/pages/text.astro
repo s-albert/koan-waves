@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import zeroCover from '../assets/zero-cover.webp';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -29,12 +31,15 @@ const poetenUrl = 'https://www.poeten.de/search/14144699/';
 					rel="noopener noreferrer"
 					aria-label="German poems and short stories"
 				>
-					<img
+					<Image
 						class="app-thumbnail"
-						src="/zero-cover.webp"
+						src={zeroCover}
 						alt="Und doch nicht da... cover artwork by Koan Waves"
 						width="900"
 						height="900"
+						widths={[320, 480, 640, 900]}
+						sizes="(max-width: 720px) 100vw, (max-width: 1100px) 50vw, 470px"
+						loading="eager"
 						decoding="async"
 					/>
 				</a>
